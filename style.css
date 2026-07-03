@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, sans-serif;
+    background: linear-gradient(180deg, #0b1120 0%, #16213e 100%);
+    color: #f7f8ff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.app {
+    width: min(520px, 100%);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(20px);
+}
+
+#title {
+    margin: 0 0 1.5rem;
+    font-size: 2rem;
+    letter-spacing: -0.04em;
+}
+
+#input,
+#add-button {
+    font-size: 1rem;
+    border: none;
+    border-radius: 14px;
+    padding: 0.95rem 1rem;
+}
+
+#input {
+    width: calc(100% - 128px);
+    background: rgba(255, 255, 255, 0.12);
+    color: #f7f8ff;
+    outline: none;
+    margin-right: 0.75rem;
+}
+
+#input::placeholder {
+    color: rgba(247, 248, 255, 0.6);
+}
+
+#add-button {
+    background: #5c7cfa;
+    color: white;
+    cursor: pointer;
+    transition: transform 120ms ease, background-color 120ms ease;
+    width: 108px;
+}
+
+#add-button:hover {
+    background: #4d67e0;
+    transform: translateY(-1px);
+}
+
+#message {
+    margin: 1rem 0 0.75rem;
+    min-height: 1.2rem;
+    color: #ffd166;
+}
+
+#task-count {
+    font-weight: 600;
+}
+
+#task-list {
+    list-style: none;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+#task-list li {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 1rem 1rem 0.9rem;
+    display: grid;
+    gap: 0.75rem;
+}
+
+#task-list li span {
+    display: block;
+    font-weight: 600;
+    color: #f7f8ff;
+}
+
+#task-list li input[type="text"] {
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 0.9rem 0.95rem;
+    color: #f7f8ff;
+    outline: none;
+}
+
+#task-list li input[type="text"]::placeholder {
+    color: rgba(247, 248, 255, 0.5);
+}
+
+#task-list li button {
+    width: fit-content;
+    border: none;
+    border-radius: 12px;
+    background: #ff6b6b;
+    color: white;
+    padding: 0.85rem 1rem;
+    cursor: pointer;
+    transition: opacity 120ms ease, transform 120ms ease;
+}
+
+#task-list li button:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
